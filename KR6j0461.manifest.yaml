@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0461/v1
+canonical_location: https://kanripo.org/bkk/KR6j0461/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說無能勝大明王陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1233
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1233.xml
+    old_id: T21n1233
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0461_000.yaml, hash: 'sha256:728cf47bb5fc33a153f2aac463f2dda78666205adb13b7f25a07e2d74b3bd2e6'}
+  - {seq: 1, filename: KR6j0461_001.yaml, hash: 'sha256:0d1832dd5eeb4cbfde9e3d47335b7632262afe8a1897fa19548f9c3b4a4c6131'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0461_001.markers.yaml, hash: 'sha256:df9dee74e440152a053d8dcfc534dc08212d161def6efd3ec54cad39159a8708'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0461_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2962
+  label: 佛說無能勝大明王陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:b6d2818699442657c4ce5e4ce8a9f536e9a042778588488c47c685665a68aab4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
