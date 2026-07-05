@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0461_000.yaml, hash: 'sha256:728cf47bb5fc33a153f2aac463f2dda78666205adb13b7f25a07e2d74b3bd2e6'}
-  - {seq: 1, filename: KR6j0461_001.yaml, hash: 'sha256:0d1832dd5eeb4cbfde9e3d47335b7632262afe8a1897fa19548f9c3b4a4c6131'}
+  - {seq: 1, filename: KR6j0461_001.yaml, hash: 'sha256:2bf6a89b3d6842b362a4e249073865f9cb1d8985b427a0a4ffa7baf4c2ee4066'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0461_001.markers.yaml, hash: 'sha256:df9dee74e440152a053d8dcfc534dc08212d161def6efd3ec54cad39159a8708'}
+  - {seq: 0, role: markers, filename: assets/KR6j0461_000.markers.yaml, hash: 'sha256:e02e3e9e9bad0494ddde931311b4d9c457580121f30fb6f33852e50d8a2ffb71'}
+  - {seq: 1, role: markers, filename: assets/KR6j0461_001.markers.yaml, hash: 'sha256:13f443b10b0766787e45390811867256b5108ad8b4983205e4cd8d04137bcf0e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 佛說無能勝大明王陀羅尼經
   type: juan
   level: 1
-hash: sha256:b6d2818699442657c4ce5e4ce8a9f536e9a042778588488c47c685665a68aab4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:86969354c549d4ac2567ec6b35d4cd07c89fb255e792b8a365a11fc1a2685247
