@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0461/v1
 canonical_location: https://kanripo.org/bkk/KR6j0461/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說無能勝大明王陀羅尼經
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0461_000.yaml, hash: 'sha256:728cf47bb5fc33a153f2aac463f2dda78666205adb13b7f25a07e2d74b3bd2e6'}
-  - {seq: 1, filename: KR6j0461_001.yaml, hash: 'sha256:2bf6a89b3d6842b362a4e249073865f9cb1d8985b427a0a4ffa7baf4c2ee4066'}
+  - {seq: 1, filename: KR6j0461_001.yaml, hash: 'sha256:5597908794279a0199ac2bde894e4897c59484bf2bdcd77528411587267318d0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0461_000.markers.yaml, hash: 'sha256:e02e3e9e9bad0494ddde931311b4d9c457580121f30fb6f33852e50d8a2ffb71'}
-  - {seq: 1, role: markers, filename: assets/KR6j0461_001.markers.yaml, hash: 'sha256:13f443b10b0766787e45390811867256b5108ad8b4983205e4cd8d04137bcf0e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0461_001.markers.yaml, hash: 'sha256:23269a6e89e26e4f4f39f6ce60a63190af9bec91dbad24261b5a6d448d9f016d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 佛說無能勝大明王陀羅尼經
   type: juan
   level: 1
-hash: sha256:86969354c549d4ac2567ec6b35d4cd07c89fb255e792b8a365a11fc1a2685247
+hash: sha256:e0365d78a946f6a06d5b2449f17cdfac7050d20f9dbb915a5624be79256cae80
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
